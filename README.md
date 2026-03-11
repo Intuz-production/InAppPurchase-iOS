@@ -1,6 +1,8 @@
-# InAppPurchase-iOS
+## About Intuz
+This library is maintained by [Intuz](https://www.intuz.com) — an AI-first software development company specializing in [iOS app development](https://www.intuz.com/ios-development)
+and [mobile app development](https://www.intuz.com/custom-app-development).
+<br><br>
 
-<h1>Introduction</h1>
 INTUZ is presenting an In-App Purchase Sample App Control to integrate inside your native iOS-based application. 
 IN-App Purchase is a simple component, which helps you to integrate straight forward method for In-app purchase functions in simple way. By using this demo you can just add the required classes to your project.
 
